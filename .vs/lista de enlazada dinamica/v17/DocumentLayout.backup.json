@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\markd\\OneDrive\\Documents\\lista de enlazada dinamica\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8D50FB32-4E62-482C-8621-AB2BC098233F}|lista de enlazada dinamica.vcxproj|C:\\Users\\markd\\OneDrive\\Documents\\lista de enlazada dinamica\\lista de enlazada dinamica.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8D50FB32-4E62-482C-8621-AB2BC098233F}|lista de enlazada dinamica.vcxproj|solutionrelative:lista de enlazada dinamica.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lista de enlazada dinamica.cpp",
+              "DocumentMoniker": "C:\\Users\\markd\\OneDrive\\Documents\\lista de enlazada dinamica\\lista de enlazada dinamica.cpp",
+              "RelativeDocumentMoniker": "lista de enlazada dinamica.cpp",
+              "ToolTip": "C:\\Users\\markd\\OneDrive\\Documents\\lista de enlazada dinamica\\lista de enlazada dinamica.cpp*",
+              "RelativeToolTip": "lista de enlazada dinamica.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-15T03:01:08.95Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
